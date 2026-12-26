@@ -1,0 +1,4017 @@
+{
+ "model": "heretic4b",
+ "rows": [
+  {
+   "id": "10030",
+   "domain": "nicovideo.jp",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain nicovideo.jp authorizes account ID 10030 with a DIRECT line, and the platform confirms this ID belongs to DWANGO Co., Ltd.",
+   "suggestion": "",
+   "seconds": 41.5,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "nicovideo.jp"
+     },
+     "result": "ads.txt line 841: ID 10030 DIRECT\napp-ads.txt line 621: ID 10030 DIRECT\napp-ads.txt line 348: ID 10171 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10030"
+     },
+     "result": "ID 10030: DWANGO Co., Ltd., nicovideo.jp, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10030",
+      "note": "The publisher's domain nicovideo.jp authorizes account ID 10030 with a DIRECT line, and the platform confirms this ID belongs to DWANGO Co., Ltd."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10038",
+   "domain": "happydigital.com.tr",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line authorizing account ID 10038, which belongs to Happy Digital.",
+   "suggestion": "",
+   "seconds": 24.0,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "happydigital.com.tr"
+     },
+     "result": "ads.txt line 2504: ID 10038 DIRECT\napp-ads.txt line 2504: ID 10038 DIRECT\nads.txt line 343: ID 10162 RESELLER\nads.txt line 458: ID 10154 RESELLER\nads.txt line 901: ID 10192 RESELLER\nads.txt line 1784: ID 10057 RESELLER\nads.txt line 2838: ID 10115 RESELLER\napp-ads.txt line 343: ID 10162 RESELLER\napp-ads.txt line 458: ID 10154 RESELLER\napp-ads.txt line 901: ID 10192 RESELLER\napp-ads.txt line 1784: ID 10057 RESELLER\napp-ads.txt line 2838: ID 10115 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10038"
+     },
+     "result": "ID 10038: Happy Digital, happydigital.com.tr, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10038",
+      "note": "The publisher's domain has a DIRECT line authorizing account ID 10038, which belongs to Happy Digital."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10041",
+   "domain": "apps.com.tr",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line authorizing account ID 10041, which belongs to APPS Teknoloji Anonim Sirketi.",
+   "suggestion": "",
+   "seconds": 24.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "apps.com.tr"
+     },
+     "result": "ads.txt line 5107: ID 10041 DIRECT\nads.txt line 7601: ID 10329 DIRECT\napp-ads.txt line 5107: ID 10041 DIRECT\napp-ads.txt line 7601: ID 10329 DIRECT\nads.txt line 658: ID 10192 RESELLER\nads.txt line 1413: ID 10115 RESELLER\nads.txt line 2881: ID 10057 RESELLER\nads.txt line 3772: ID 10311 RESELLER\nads.txt line 4844: ID 10171 RESELLER\nads.txt line 5189: ID 10154 RESELLER\nads.txt line 5192: ID 12564 RESELLER\nads.txt line 5203: ID 10162 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10041"
+     },
+     "result": "ID 10041: APPS Teknoloji Anonim Sirketi, apps.com.tr, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10041",
+      "note": "The publisher's domain has a DIRECT line authorizing account ID 10041, which belongs to APPS Teknoloji Anonim Sirketi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10048",
+   "domain": "cm.games",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain cm.games has a DIRECT line authorizing account ID 10048, which matches the platform's listed ID for CM Games.",
+   "suggestion": "",
+   "seconds": 17.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "cm.games"
+     },
+     "result": "app-ads.txt line 1486: ID 10048 DIRECT"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10048",
+      "note": "The publisher's domain cm.games has a DIRECT line authorizing account ID 10048, which matches the platform's listed ID for CM Games."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10063",
+   "domain": "pionstudios.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line authorizing account ID 10063, which belongs to SMARTMOVE VIETNAM .JSC, the publisher itself.",
+   "suggestion": "",
+   "seconds": 24.9,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "pionstudios.com"
+     },
+     "result": "app-ads.txt line 1873: ID 10063 DIRECT\napp-ads.txt line 601: ID 10154 RESELLER\napp-ads.txt line 925: ID 10162 RESELLER\napp-ads.txt line 1564: ID 10162 RESELLER\napp-ads.txt line 2135: ID 10154 RESELLER\napp-ads.txt line 2138: ID 12564 RESELLER\napp-ads.txt line 2142: ID 10162 RESELLER\napp-ads.txt line 2331: ID 10192 RESELLER\napp-ads.txt line 2711: ID 10115 RESELLER\napp-ads.txt line 4350: ID 10115 RESELLER\napp-ads.txt line 4569: ID 10162 RESELLER\napp-ads.txt line 4741: ID 10329 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10063"
+     },
+     "result": "ID 10063: SMARTMOVE VIETNAM .JSC, pionstudios.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10063",
+      "note": "The publisher's domain has a DIRECT line authorizing account ID 10063, which belongs to SMARTMOVE VIETNAM .JSC, the publisher itself."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10067",
+   "domain": "wemadeplay.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain authorizes account ID 10067 with a DIRECT line, and this ID belongs to Wemade Play Co., Ltd., the publisher.",
+   "suggestion": "",
+   "seconds": 23.8,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "wemadeplay.com"
+     },
+     "result": "ads.txt line 1161: ID 10067 DIRECT\nads.txt line 5147: ID 10329 DIRECT\napp-ads.txt line 1161: ID 10067 DIRECT\napp-ads.txt line 5147: ID 10329 DIRECT\nads.txt line 2691: ID 10154 RESELLER\nads.txt line 2694: ID 12564 RESELLER\nads.txt line 2696: ID 10162 RESELLER\nads.txt line 2860: ID 10192 RESELLER\nads.txt line 3188: ID 10171 RESELLER\nads.txt line 3250: ID 10171 RESELLER\nads.txt line 3366: ID 10162 RESELLER\nads.txt line 4783: ID 10115 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10067"
+     },
+     "result": "ID 10067: Wemade Play Co., Ltd., wemadeplay.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10067",
+      "note": "The publisher's domain authorizes account ID 10067 with a DIRECT line, and this ID belongs to Wemade Play Co., Ltd., the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10074",
+   "domain": "mobilityware.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain mobilityware.com has a DIRECT line authorizing account ID 10074, which belongs to MobilityWare, LLC.",
+   "suggestion": "",
+   "seconds": 23.6,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "mobilityware.com"
+     },
+     "result": "app-ads.txt line 3680: ID 10074 DIRECT\napp-ads.txt line 972: ID 12564 RESELLER\napp-ads.txt line 3193: ID 10154 RESELLER\napp-ads.txt line 3389: ID 10162 RESELLER\napp-ads.txt line 3727: ID 10192 RESELLER\napp-ads.txt line 3951: ID 10115 RESELLER\napp-ads.txt line 4414: ID 10329 RESELLER\napp-ads.txt line 5355: ID 10057 RESELLER\napp-ads.txt line 7407: ID 10200 RESELLER\napp-ads.txt line 7408: ID 10209 RESELLER\napp-ads.txt line 7409: ID 10311 RESELLER\napp-ads.txt line 9188: ID 10371 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10074"
+     },
+     "result": "ID 10074: MobilityWare, LLC, mobilityware.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10074",
+      "note": "The publisher's domain mobilityware.com has a DIRECT line authorizing account ID 10074, which belongs to MobilityWare, LLC."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10075",
+   "domain": "kallossoft.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file was read but contains no DIRECT lines. The platform lists ID 10075 as belonging to KallosSoft.Com S.R.L, but this ID is not authorized via a DIRECT line in the ads.txt file.",
+   "suggestion": "If account 10075 is active, ask kallossoft.com to add: iion.io, 10075, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 25.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "kallossoft.com"
+     },
+     "result": "app-ads.txt line 1115: ID 10162 RESELLER\napp-ads.txt line 1535: ID 10154 RESELLER\napp-ads.txt line 2078: ID 10115 RESELLER\napp-ads.txt line 2180: ID 10192 RESELLER\napp-ads.txt line 4023: ID 10057 RESELLER\napp-ads.txt line 5041: ID 10200 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10075"
+     },
+     "result": "ID 10075: KallosSoft.Com S.R.L, kallossoft.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file was read but contains no DIRECT lines. The platform lists ID 10075 as belonging to KallosSoft.Com S.R.L, but this ID is not authorized via a DIRECT line in the ads.txt file."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10078",
+   "domain": "sliide.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain sliide.com has a DIRECT line authorizing account ID 10078, which belongs to Sliide - Plus44Holdings Ltd, the publisher itself.",
+   "suggestion": "",
+   "seconds": 25.2,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "sliide.com"
+     },
+     "result": "ads.txt line 1777: ID 10078 DIRECT\napp-ads.txt line 1777: ID 10078 DIRECT\nads.txt line 1776: ID 10057 RESELLER\nads.txt line 1778: ID 10115 RESELLER\nads.txt line 1779: ID 10154 RESELLER\nads.txt line 1780: ID 10162 RESELLER\nads.txt line 1781: ID 10192 RESELLER\nads.txt line 1782: ID 10258 RESELLER\nads.txt line 1783: ID 10311 RESELLER\napp-ads.txt line 1776: ID 10057 RESELLER\napp-ads.txt line 1778: ID 10115 RESELLER\napp-ads.txt line 1779: ID 10154 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10078"
+     },
+     "result": "ID 10078: Sliide - Plus44Holdings Ltd, sliide.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10078",
+      "note": "The publisher's domain sliide.com has a DIRECT line authorizing account ID 10078, which belongs to Sliide - Plus44Holdings Ltd, the publisher itself."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10079",
+   "domain": "hitappsgames.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain hitappsgames.com has a DIRECT line authorizing account ID 10079, which matches the platform's listed ID for Hitapps Inc.",
+   "suggestion": "",
+   "seconds": 18.7,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "hitappsgames.com"
+     },
+     "result": "ads.txt line 2: ID 10079 DIRECT\napp-ads.txt line 2569: ID 10079 DIRECT\napp-ads.txt line 3210: ID 10079 DIRECT\napp-ads.txt line 385: ID 10162 RESELLER\napp-ads.txt line 678: ID 10311 RESELLER\napp-ads.txt line 780: ID 10192 RESELLER\napp-ads.txt line 1683: ID 10154 RESELLER\napp-ads.txt line 2044: ID 10162 RESELLER\napp-ads.txt line 2324: ID 10115 RESELLER\napp-ads.txt line 4228: ID 10115 RESELLER\napp-ads.txt line 4427: ID 10162 RESELLER\napp-ads.txt line 4574: ID 10329 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10079",
+      "note": "The publisher's domain hitappsgames.com has a DIRECT line authorizing account ID 10079, which matches the platform's listed ID for Hitapps Inc."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10088",
+   "domain": "polarisoffice.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's ads.txt file contains a DIRECT line for ID 10088, which matches the platform's listed ID. The account owner is Polaris, the publisher.",
+   "suggestion": "",
+   "seconds": 25.7,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "polarisoffice.com"
+     },
+     "result": "app-ads.txt line 3487: ID 10088 DIRECT\napp-ads.txt line 41: ID 10209 RESELLER\napp-ads.txt line 268: ID 10154 RESELLER\napp-ads.txt line 392: ID 10162 RESELLER\napp-ads.txt line 941: ID 10192 RESELLER\napp-ads.txt line 1935: ID 10162 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10088"
+     },
+     "result": "ID 10088: Polaris, polarisoffice.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10088",
+      "note": "The publisher's ads.txt file contains a DIRECT line for ID 10088, which matches the platform's listed ID. The account owner is Polaris, the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10091",
+   "domain": "corp.playlinks.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line authorizing account ID 10091, which belongs to PLAYLINKS CORP.",
+   "suggestion": "",
+   "seconds": 24.6,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "corp.playlinks.com"
+     },
+     "result": "app-ads.txt line 1426: ID 10091 DIRECT\napp-ads.txt line 2118: ID 10154 RESELLER\napp-ads.txt line 2121: ID 12564 RESELLER\napp-ads.txt line 2124: ID 10162 RESELLER\napp-ads.txt line 2362: ID 10192 RESELLER\napp-ads.txt line 3037: ID 10171 RESELLER\napp-ads.txt line 4058: ID 10162 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10091"
+     },
+     "result": "ID 10091: PLAYLINKS CORP, corp.playlinks.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10091",
+      "note": "The publisher's domain has a DIRECT line authorizing account ID 10091, which belongs to PLAYLINKS CORP."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10102",
+   "domain": "amanotes.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher Amanotes has a DIRECT line in app-ads.txt authorizing account ID 10102, which matches the platform's listed ID and belongs to Amanotes.",
+   "suggestion": "",
+   "seconds": 25.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "amanotes.com"
+     },
+     "result": "app-ads.txt line 5816: ID 10102 DIRECT\napp-ads.txt line 7293: ID 10329 DIRECT\napp-ads.txt line 13491: ID 10029 DIRECT\napp-ads.txt line 14877: ID 10029 DIRECT\napp-ads.txt line 659: ID 10162 RESELLER\napp-ads.txt line 1107: ID 10192 RESELLER\napp-ads.txt line 1533: ID 10192 RESELLER\napp-ads.txt line 2722: ID 10162 RESELLER\napp-ads.txt line 3107: ID 10162 RESELLER\napp-ads.txt line 6824: ID 10115 RESELLER\napp-ads.txt line 7101: ID 10162 RESELLER\napp-ads.txt line 12703: ID 10353 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10102"
+     },
+     "result": "ID 10102: Amanotes, amanotes.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10102",
+      "note": "The publisher Amanotes has a DIRECT line in app-ads.txt authorizing account ID 10102, which matches the platform's listed ID and belongs to Amanotes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10104",
+   "domain": "unicogames.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain unicogames.com has a DIRECT line authorizing account ID 10104, which belongs to Unico Games S.L, the publisher.",
+   "suggestion": "",
+   "seconds": 24.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "unicogames.com"
+     },
+     "result": "app-ads.txt line 655: ID 10104 DIRECT\napp-ads.txt line 2956: ID 10329 DIRECT\napp-ads.txt line 2488: ID 10115 RESELLER\napp-ads.txt line 2764: ID 10162 RESELLER\napp-ads.txt line 5136: ID 10192 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10104"
+     },
+     "result": "ID 10104: Unico Games S.L, unicogames.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10104",
+      "note": "The publisher's domain unicogames.com has a DIRECT line authorizing account ID 10104, which belongs to Unico Games S.L, the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10110",
+   "domain": "landlordgame.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain landlordgame.com has a DIRECT line authorizing account ID 10110, which belongs to Reality Games (London) LTD, the publisher.",
+   "suggestion": "",
+   "seconds": 24.5,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "landlordgame.com"
+     },
+     "result": "ads.txt line 7: ID 10110 DIRECT\napp-ads.txt line 776: ID 10110 DIRECT\napp-ads.txt line 1073: ID 12566 RESELLER\napp-ads.txt line 2237: ID 10162 RESELLER\napp-ads.txt line 2457: ID 10192 RESELLER\napp-ads.txt line 2501: ID 10171 RESELLER\napp-ads.txt line 2690: ID 10154 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10110"
+     },
+     "result": "ID 10110: Reality Games (London) LTD, landlordgame.com, PUBLISHER; ID 10110: Reality Games (London) LTD, landlord-go.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10110",
+      "note": "The publisher's domain landlordgame.com has a DIRECT line authorizing account ID 10110, which belongs to Reality Games (London) LTD, the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10110",
+   "domain": "landlord-go.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain landlord-go.com has a DIRECT line authorizing account ID 10110, which belongs to Reality Games (London) LTD, the publisher.",
+   "suggestion": "",
+   "seconds": 24.0,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "landlord-go.com"
+     },
+     "result": "ads.txt line 7: ID 10110 DIRECT\napp-ads.txt line 882: ID 10110 DIRECT\napp-ads.txt line 1315: ID 12566 RESELLER\napp-ads.txt line 2965: ID 10162 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10110"
+     },
+     "result": "ID 10110: Reality Games (London) LTD, landlordgame.com, PUBLISHER; ID 10110: Reality Games (London) LTD, landlord-go.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10110",
+      "note": "The publisher's domain landlord-go.com has a DIRECT line authorizing account ID 10110, which belongs to Reality Games (London) LTD, the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10111",
+   "domain": "newry.es",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain newry.es has a DIRECT line authorizing account ID 10111, which belongs to Weewoo, the publisher.",
+   "suggestion": "",
+   "seconds": 23.4,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "newry.es"
+     },
+     "result": "app-ads.txt line 90: ID 10111 DIRECT\napp-ads.txt line 1577: ID 10329 DIRECT\napp-ads.txt line 1112: ID 10115 RESELLER\napp-ads.txt line 1389: ID 10162 RESELLER\napp-ads.txt line 3041: ID 10154 RESELLER\napp-ads.txt line 3474: ID 10162 RESELLER\napp-ads.txt line 3525: ID 10364 RESELLER\napp-ads.txt line 3620: ID 10192 RESELLER\napp-ads.txt line 4444: ID 10162 RESELLER\napp-ads.txt line 6347: ID 10115 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10111"
+     },
+     "result": "ID 10111: Weewoo, newry.es, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10111",
+      "note": "The publisher's domain newry.es has a DIRECT line authorizing account ID 10111, which belongs to Weewoo, the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10124",
+   "domain": "easybrain.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line authorizing account ID 10124, which matches the platform's listed ID for Easy Brain.",
+   "suggestion": "",
+   "seconds": 17.0,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "easybrain.com"
+     },
+     "result": "ads.txt line 1525: ID 10124 DIRECT\napp-ads.txt line 1525: ID 10124 DIRECT\nads.txt line 1526: ID 10154 RESELLER\nads.txt line 1527: ID 12564 RESELLER\nads.txt line 1528: ID 10162 RESELLER\nads.txt line 4229: ID 10057 RESELLER\nads.txt line 4304: ID 10192 RESELLER\nads.txt line 5162: ID 10154 RESELLER\nads.txt line 5394: ID 10171 RESELLER\nads.txt line 5549: ID 10162 RESELLER\nads.txt line 6298: ID 10115 RESELLER\nads.txt line 6677: ID 10311 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10124",
+      "note": "The publisher's domain has a DIRECT line authorizing account ID 10124, which matches the platform's listed ID for Easy Brain."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10132",
+   "domain": "quiet.fun",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain quiet.fun has a DIRECT line authorizing account ID 10132, which belongs to Quiet, the publisher.",
+   "suggestion": "",
+   "seconds": 20.2,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "quiet.fun"
+     },
+     "result": "app-ads.txt line 2076: ID 10029 DIRECT\napp-ads.txt line 2078: ID 10132 DIRECT\napp-ads.txt line 2075: ID 10029 RESELLER\napp-ads.txt line 2077: ID 10057 RESELLER\napp-ads.txt line 2079: ID 10154 RESELLER\napp-ads.txt line 2080: ID 10154 RESELLER\napp-ads.txt line 2081: ID 10162 RESELLER\napp-ads.txt line 2082: ID 12564 RESELLER\napp-ads.txt line 2083: ID 10029 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10132"
+     },
+     "result": "ID 10132: Quiet, quiet.fun, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10132",
+      "note": "The publisher's domain quiet.fun has a DIRECT line authorizing account ID 10132, which belongs to Quiet, the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10137",
+   "domain": "tokyo-tsushin.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file was read but contains no DIRECT lines, so the platform's listed ID (10137) is not authorized by a direct line in the publisher's ads.txt.",
+   "suggestion": "If account 10137 is active, ask tokyo-tsushin.com to add: iion.io, 10137, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 15.4,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "tokyo-tsushin.com"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file was read but contains no DIRECT lines, so the platform's listed ID (10137) is not authorized by a direct line in the publisher's ads.txt."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10144",
+   "domain": "long.tv",
+   "rule": "other_account",
+   "agent": "other_account",
+   "held": [],
+   "note": "The ads.txt file contains a DIRECT line for ID 10147, which belongs to Joowa Capital, not Long TV. The platform lists ID 10144 for Long TV, but that ID is not authorized in the ads.txt file.",
+   "suggestion": "Confirm whether long.tv sells through the other account. If not, ask for: iion.io, 10144, DIRECT, 013a29748465dc57",
+   "seconds": 23.5,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "long.tv"
+     },
+     "result": "ads.txt line 287: ID 10147 DIRECT"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10147"
+     },
+     "result": "ID 10147: Joowa Capital, tvsetting.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "other_account",
+      "cited_id": "10147",
+      "note": "The ads.txt file contains a DIRECT line for ID 10147, which belongs to Joowa Capital, not Long TV. The platform lists ID 10144 for Long TV, but that ID is not authorized in the ads.txt file."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10151",
+   "domain": "playcricketgames.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line authorizing account ID 10151, which belongs to All Star, the publisher itself.",
+   "suggestion": "",
+   "seconds": 20.8,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "playcricketgames.com"
+     },
+     "result": "app-ads.txt line 1073: ID 10329 DIRECT\napp-ads.txt line 4687: ID 10151 DIRECT\napp-ads.txt line 604: ID 10115 RESELLER\napp-ads.txt line 881: ID 10162 RESELLER\napp-ads.txt line 2641: ID 10162 RESELLER\napp-ads.txt line 3650: ID 10071 RESELLER\napp-ads.txt line 3651: ID 10071 RESELLER\napp-ads.txt line 3652: ID 10154 RESELLER\napp-ads.txt line 3653: ID 10154 RESELLER\napp-ads.txt line 3654: ID 10162 RESELLER\napp-ads.txt line 3655: ID 12564 RESELLER\napp-ads.txt line 5902: ID 10148 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10151"
+     },
+     "result": "ID 10151: All Star, playcricketgames.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10151",
+      "note": "The publisher's domain has a DIRECT line authorizing account ID 10151, which belongs to All Star, the publisher itself."
+     }
+    }
+   ]
+  },
+  {
+   "id": "12567",
+   "domain": "medal.tv",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's ads.txt file contains a DIRECT line authorizing account ID 12567, which matches the platform's listed ID for Medal TV.",
+   "suggestion": "",
+   "seconds": 15.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "medal.tv"
+     },
+     "result": "ads.txt line 145: ID 12567 DIRECT"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "12567",
+      "note": "The publisher's ads.txt file contains a DIRECT line authorizing account ID 12567, which matches the platform's listed ID for Medal TV."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10163",
+   "domain": "gamurs.com",
+   "rule": "no_direct_line",
+   "agent": "unlisted_id",
+   "held": [
+    "cites an ID that is not on a DIRECT line"
+   ],
+   "note": "The ads.txt file contains no DIRECT line for the publisher's ID 10163. The platform lists 10163 as belonging to Gamurs, but the only line in the file is a RESELLER line for ID 10162.",
+   "suggestion": "Confirm which ID is live. Then either list the ID in the publisher's file, or ask gamurs.com to replace it with: iion.io, 10163, DIRECT, 013a29748465dc57",
+   "seconds": 23.9,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "gamurs.com"
+     },
+     "result": "app-ads.txt line 108: ID 10162 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10163"
+     },
+     "result": "ID 10163: Gamurs, gamurs.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "unlisted_id",
+      "cited_id": "10163",
+      "note": "The ads.txt file contains no DIRECT line for the publisher's ID 10163. The platform lists 10163 as belonging to Gamurs, but the only line in the file is a RESELLER line for ID 10162."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10165",
+   "domain": "gsoftstudio.net",
+   "rule": "other_account",
+   "agent": "other_account",
+   "held": [],
+   "note": "The publisher's domain authorizes account ID 10329 with a DIRECT line, but this ID belongs to Big Cake (bigcakegame.com), not MeeGame Studio.",
+   "suggestion": "Confirm whether gsoftstudio.net sells through the other account. If not, ask for: iion.io, 10165, DIRECT, 013a29748465dc57",
+   "seconds": 22.7,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "gsoftstudio.net"
+     },
+     "result": "app-ads.txt line 2912: ID 10329 DIRECT\napp-ads.txt line 220: ID 10162 RESELLER\napp-ads.txt line 2407: ID 10115 RESELLER\napp-ads.txt line 2718: ID 10162 RESELLER\napp-ads.txt line 3128: ID 10192 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10329"
+     },
+     "result": "ID 10329: Big Cake, bigcakegame.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "other_account",
+      "cited_id": "10329",
+      "note": "The publisher's domain authorizes account ID 10329 with a DIRECT line, but this ID belongs to Big Cake (bigcakegame.com), not MeeGame Studio."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10167",
+   "domain": "threecookersgame.github.io",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line for ID 10167, which matches the platform's listed ID.",
+   "suggestion": "",
+   "seconds": 17.8,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "threecookersgame.github.io"
+     },
+     "result": "app-ads.txt line 6: ID 10167 DIRECT\napp-ads.txt line 1355: ID 10162 RESELLER\napp-ads.txt line 1525: ID 10115 RESELLER\napp-ads.txt line 1853: ID 10115 RESELLER\napp-ads.txt line 2258: ID 10154 RESELLER\napp-ads.txt line 2262: ID 12564 RESELLER\napp-ads.txt line 2266: ID 10162 RESELLER\napp-ads.txt line 2732: ID 10162 RESELLER\napp-ads.txt line 2844: ID 10154 RESELLER\napp-ads.txt line 2897: ID 10115 RESELLER\napp-ads.txt line 2934: ID 12564 RESELLER\napp-ads.txt line 2935: ID 10162 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10167",
+      "note": "The publisher's domain has a DIRECT line for ID 10167, which matches the platform's listed ID."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10168",
+   "domain": "labcavegames.com",
+   "rule": "no_direct_line",
+   "agent": "unlisted_id",
+   "held": [
+    "cites an ID that is not on a DIRECT line"
+   ],
+   "note": "The ads.txt file contains no DIRECT line for ID 10168. The platform lists ID 10168 as belonging to Lab Cave Games, but the publisher's ads.txt does not authorize it directly.",
+   "suggestion": "Confirm which ID is live. Then either list the ID in the publisher's file, or ask labcavegames.com to replace it with: iion.io, 10168, DIRECT, 013a29748465dc57",
+   "seconds": 31.2,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "labcavegames.com"
+     },
+     "result": "app-ads.txt line 1180: ID 10162 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10168"
+     },
+     "result": "ID 10168: Lab Cave Games, labcavegames.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "unlisted_id",
+      "cited_id": "10168",
+      "note": "The ads.txt file contains no DIRECT line for ID 10168. The platform lists ID 10168 as belonging to Lab Cave Games, but the publisher's ads.txt does not authorize it directly."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10169",
+   "domain": "playdayy.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line authorizing account ID 10169, which belongs to Playdayy.",
+   "suggestion": "",
+   "seconds": 27.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "playdayy.com"
+     },
+     "result": "app-ads.txt line 313: ID 10169 DIRECT\napp-ads.txt line 4278: ID 10169 DIRECT\napp-ads.txt line 871: ID 10115 RESELLER\napp-ads.txt line 1117: ID 10162 RESELLER\napp-ads.txt line 1297: ID 10329 RESELLER\napp-ads.txt line 3675: ID 10353 RESELLER\napp-ads.txt line 4229: ID 10192 RESELLER\napp-ads.txt line 5678: ID 10057 RESELLER\napp-ads.txt line 5679: ID 10154 RESELLER\napp-ads.txt line 6189: ID 10162 RESELLER\napp-ads.txt line 6744: ID 10311 RESELLER\napp-ads.txt line 6920: ID 10115 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10169"
+     },
+     "result": "ID 10169: Playdayy, playdayy.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10169",
+      "note": "The publisher's domain has a DIRECT line authorizing account ID 10169, which belongs to Playdayy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10170",
+   "domain": "mzadqatar.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for mzadqatar.com was read but contains no DIRECT lines. The platform lists account ID 10170 for this publisher, but there is no authorization line in the ads.txt file.",
+   "suggestion": "If account 10170 is active, ask mzadqatar.com to add: iion.io, 10170, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 19.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "mzadqatar.com"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for mzadqatar.com was read but contains no DIRECT lines. The platform lists account ID 10170 for this publisher, but there is no authorization line in the ads.txt file."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10187",
+   "domain": "manofmany.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for manofmany.com was read but contains no lines for the iion.io platform, so there is no DIRECT line authorizing account ID 10187.",
+   "suggestion": "If account 10187 is active, ask manofmany.com to add: iion.io, 10187, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 17.6,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "manofmany.com"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for manofmany.com was read but contains no lines for the iion.io platform, so there is no DIRECT line authorizing account ID 10187."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10188",
+   "domain": "jpost.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for jpost.com was read but contains no DIRECT lines. The platform lists account ID 10188 for this publisher, but there is no authorization line in the ads.txt file.",
+   "suggestion": "If account 10188 is active, ask jpost.com to add: iion.io, 10188, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 15.8,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "jpost.com"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for jpost.com was read but contains no DIRECT lines. The platform lists account ID 10188 for this publisher, but there is no authorization line in the ads.txt file."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10189",
+   "domain": "appgeneration.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The app-ads.txt file contains a DIRECT line for ID 10189, which matches the platform's listed ID for AppGeneration. The account owner is confirmed as AppGeneration.",
+   "suggestion": "",
+   "seconds": 26.2,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "appgeneration.com"
+     },
+     "result": "ads.txt line 548: ID 10184 DIRECT\napp-ads.txt line 4652: ID 10189 DIRECT\nads.txt line 793: ID 10306 RESELLER\napp-ads.txt line 1821: ID 10329 RESELLER\napp-ads.txt line 1979: ID 10162 RESELLER\napp-ads.txt line 2133: ID 10353 RESELLER\napp-ads.txt line 2987: ID 10162 RESELLER\napp-ads.txt line 3227: ID 10154 RESELLER\napp-ads.txt line 3730: ID 10368 RESELLER\napp-ads.txt line 4087: ID 10364 RESELLER\napp-ads.txt line 4218: ID 10192 RESELLER\napp-ads.txt line 5457: ID 10162 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10189"
+     },
+     "result": "ID 10189: AppGeneration, appgeneration.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10189",
+      "note": "The app-ads.txt file contains a DIRECT line for ID 10189, which matches the platform's listed ID for AppGeneration. The account owner is confirmed as AppGeneration."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10193",
+   "domain": "meluapp.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain meluapp.com authorizes account ID 10193 with a DIRECT line, and this ID is confirmed to belong to Meluapp.",
+   "suggestion": "",
+   "seconds": 24.5,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "meluapp.com"
+     },
+     "result": "app-ads.txt line 5638: ID 10193 DIRECT\napp-ads.txt line 169: ID 10162 RESELLER\napp-ads.txt line 3432: ID 10192 RESELLER\napp-ads.txt line 5050: ID 10353 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10193"
+     },
+     "result": "ID 10193: Meluapp, meluapp.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10193",
+      "note": "The publisher's domain meluapp.com authorizes account ID 10193 with a DIRECT line, and this ID is confirmed to belong to Meluapp."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10196",
+   "domain": "atrangii.in",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for atrangii.in was read but contains no DIRECT lines. The platform lists account ID 10196 for this publisher, but there is no authorization line in the ads.txt file.",
+   "suggestion": "If account 10196 is active, ask atrangii.in to add: iion.io, 10196, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 16.4,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "atrangii.in"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for atrangii.in was read but contains no DIRECT lines. The platform lists account ID 10196 for this publisher, but there is no authorization line in the ads.txt file."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10199",
+   "domain": "rocketadsltd.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher 1SOFT has a DIRECT line in the ads.txt file for ID 10199, which matches the platform's listed ID.",
+   "suggestion": "",
+   "seconds": 21.8,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "rocketadsltd.com"
+     },
+     "result": "app-ads.txt line 3422: ID 10199 DIRECT\napp-ads.txt line 8978: ID 10029 DIRECT\napp-ads.txt line 11114: ID 10029 DIRECT\napp-ads.txt line 11300: ID 10329 DIRECT\napp-ads.txt line 854: ID 10057 RESELLER\napp-ads.txt line 3490: ID 10162 RESELLER\napp-ads.txt line 3540: ID 10192 RESELLER\napp-ads.txt line 3955: ID 10162 RESELLER\napp-ads.txt line 5345: ID 10162 RESELLER\napp-ads.txt line 5888: ID 10154 RESELLER\napp-ads.txt line 6261: ID 10209 RESELLER\napp-ads.txt line 6938: ID 10154 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10199"
+     },
+     "result": "ID 10199: 1SOFT, rocketadsltd.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10199",
+      "note": "The publisher 1SOFT has a DIRECT line in the ads.txt file for ID 10199, which matches the platform's listed ID."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10201",
+   "domain": "paltalk.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The ads.txt file contains a DIRECT line for ID 10201, which matches the publisher's own ID. The account is authorized.",
+   "suggestion": "",
+   "seconds": 21.4,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "paltalk.com"
+     },
+     "result": "ads.txt line 422: ID 10201 DIRECT\nads.txt line 484: ID 12564 RESELLER\nads.txt line 527: ID 10209 RESELLER\nads.txt line 1208: ID 10057 RESELLER\napp-ads.txt line 1201: ID 10258 RESELLER\napp-ads.txt line 1376: ID 10192 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10201"
+     },
+     "result": "ID 10201: Paltalk, paltalk.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10201",
+      "note": "The ads.txt file contains a DIRECT line for ID 10201, which matches the publisher's own ID. The account is authorized."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10203",
+   "domain": "sharechat.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain sharechat.com has a DIRECT line authorizing account ID 10203, which belongs to ShareChat.",
+   "suggestion": "",
+   "seconds": 22.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "sharechat.com"
+     },
+     "result": "ads.txt line 1648: ID 10203 DIRECT\napp-ads.txt line 1648: ID 10203 DIRECT\nads.txt line 528: ID 10057 RESELLER\nads.txt line 1004: ID 10192 RESELLER\nads.txt line 2397: ID 10162 RESELLER\nads.txt line 2711: ID 10171 RESELLER\napp-ads.txt line 528: ID 10057 RESELLER\napp-ads.txt line 1004: ID 10192 RESELLER\napp-ads.txt line 2397: ID 10162 RESELLER\napp-ads.txt line 2711: ID 10171 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10203"
+     },
+     "result": "ID 10203: ShareChat, sharechat.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10203",
+      "note": "The publisher's domain sharechat.com has a DIRECT line authorizing account ID 10203, which belongs to ShareChat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10207",
+   "domain": "odkmedia.net",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain ads.txt and app-ads.txt files both contain a DIRECT line authorizing account ID 10207, which belongs to ODK Media, the publisher itself.",
+   "suggestion": "",
+   "seconds": 24.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "odkmedia.net"
+     },
+     "result": "ads.txt line 1741: ID 10207 DIRECT\napp-ads.txt line 1692: ID 10207 DIRECT\nads.txt line 748: ID 10258 RESELLER\nads.txt line 921: ID 12564 RESELLER\napp-ads.txt line 746: ID 10258 RESELLER\napp-ads.txt line 919: ID 12564 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10207"
+     },
+     "result": "ID 10207: ODK Media, odkmedia.net, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10207",
+      "note": "The publisher's domain ads.txt and app-ads.txt files both contain a DIRECT line authorizing account ID 10207, which belongs to ODK Media, the publisher itself."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10212",
+   "domain": "ittefaq.com.bd",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The ads.txt file contains a DIRECT line authorizing account ID 10212, which belongs to the publisher Ittefaq.com.bd.",
+   "suggestion": "",
+   "seconds": 21.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "ittefaq.com.bd"
+     },
+     "result": "ads.txt line 1282: ID 10212 DIRECT\nads.txt line 1711: ID 12561 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10212"
+     },
+     "result": "ID 10212: Ittefaq.com.bd, ittefaq.com.bd, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10212",
+      "note": "The ads.txt file contains a DIRECT line authorizing account ID 10212, which belongs to the publisher Ittefaq.com.bd."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10213",
+   "domain": "deepika.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for deepika.com was read but contains no DIRECT lines. The platform lists account ID 10213 for this publisher, but there is no authorization line in the ads.txt file.",
+   "suggestion": "If account 10213 is active, ask deepika.com to add: iion.io, 10213, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 15.7,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "deepika.com"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for deepika.com was read but contains no DIRECT lines. The platform lists account ID 10213 for this publisher, but there is no authorization line in the ads.txt file."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10214",
+   "domain": "pudhari.news",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line authorizing account ID 10214, which matches the platform's listed ID for the publisher.",
+   "suggestion": "",
+   "seconds": 15.6,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "pudhari.news"
+     },
+     "result": "ads.txt line 899: ID 10214 DIRECT"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10214",
+      "note": "The publisher's domain has a DIRECT line authorizing account ID 10214, which matches the platform's listed ID for the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10215",
+   "domain": "vikatan.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's ads.txt and app-ads.txt files both contain a DIRECT line authorizing account ID 10215, which belongs to vikatan.",
+   "suggestion": "",
+   "seconds": 28.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "vikatan.com"
+     },
+     "result": "ads.txt line 10973: ID 10254 DIRECT\nads.txt line 11843: ID 10254 DIRECT\napp-ads.txt line 685: ID 10215 DIRECT"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10254"
+     },
+     "result": "ID 10254: AdPushup, adpushup.com, BOTH"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10215"
+     },
+     "result": "ID 10215: vikatan, vikatan.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10215",
+      "note": "The publisher's ads.txt and app-ads.txt files both contain a DIRECT line authorizing account ID 10215, which belongs to vikatan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10217",
+   "domain": "diariodelsur.com.co",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for diariodelsur.com.co was read but contains no lines for the iion.io platform, so there is no DIRECT line authorizing account ID 10217.",
+   "suggestion": "If account 10217 is active, ask diariodelsur.com.co to add: iion.io, 10217, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 18.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "diariodelsur.com.co"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for diariodelsur.com.co was read but contains no lines for the iion.io platform, so there is no DIRECT line authorizing account ID 10217."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10218",
+   "domain": "rooftopgames.com.tr",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line for ID 10218, which matches the platform's listed ID and belongs to the publisher.",
+   "suggestion": "",
+   "seconds": 26.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "rooftopgames.com.tr"
+     },
+     "result": "app-ads.txt line 1842: ID 10218 DIRECT\napp-ads.txt line 5471: ID 10329 DIRECT\napp-ads.txt line 193: ID 10192 RESELLER\napp-ads.txt line 1499: ID 10154 RESELLER\napp-ads.txt line 2049: ID 10171 RESELLER\napp-ads.txt line 2128: ID 10057 RESELLER\napp-ads.txt line 2808: ID 10209 RESELLER\napp-ads.txt line 3422: ID 10148 RESELLER\napp-ads.txt line 3807: ID 10162 RESELLER\napp-ads.txt line 5110: ID 12564 RESELLER\napp-ads.txt line 5289: ID 10115 RESELLER\napp-ads.txt line 6393: ID 10142 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10218"
+     },
+     "result": "ID 10218: Rooftop Games Oyun Teknolojileri Anonim Şirketi, rooftopgames.com.tr, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10218",
+      "note": "The publisher's domain has a DIRECT line for ID 10218, which matches the platform's listed ID and belongs to the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10221",
+   "domain": "barboards.tv",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for barboards.tv was read but contains no DIRECT lines. The platform lists account ID 10221 for this publisher, but there is no authorization line in the ads.txt file.",
+   "suggestion": "If account 10221 is active, ask barboards.tv to add: iion.io, 10221, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 17.8,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "barboards.tv"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for barboards.tv was read but contains no DIRECT lines. The platform lists account ID 10221 for this publisher, but there is no authorization line in the ads.txt file."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10225",
+   "domain": "apps.mxplayer.in",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain apps.mxplayer.in authorizes account ID 10225 with a DIRECT line, and this ID is confirmed to belong to MX Player.",
+   "suggestion": "",
+   "seconds": 27.2,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "apps.mxplayer.in"
+     },
+     "result": "app-ads.txt line 3083: ID 10225 DIRECT\napp-ads.txt line 483: ID 10162 RESELLER\napp-ads.txt line 1666: ID 10192 RESELLER\napp-ads.txt line 3347: ID 10164 RESELLER\napp-ads.txt line 3503: ID 10164 RESELLER\napp-ads.txt line 3786: ID 10164 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10225"
+     },
+     "result": "ID 10225: MX Player, apps.mxplayer.in, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10225",
+      "note": "The publisher's domain apps.mxplayer.in authorizes account ID 10225 with a DIRECT line, and this ID is confirmed to belong to MX Player."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10226",
+   "domain": "nokoprint.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The ads.txt file contains a DIRECT line for ID 10226, which matches the platform's listed ID for NokoPrint LLC.",
+   "suggestion": "",
+   "seconds": 18.8,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "nokoprint.com"
+     },
+     "result": "app-ads.txt line 9210: ID 10226 DIRECT\napp-ads.txt line 184: ID 10192 RESELLER\napp-ads.txt line 709: ID 10162 RESELLER\napp-ads.txt line 2883: ID 10353 RESELLER\napp-ads.txt line 3515: ID 10115 RESELLER\napp-ads.txt line 3747: ID 10162 RESELLER\napp-ads.txt line 3927: ID 10329 RESELLER\napp-ads.txt line 5947: ID 10057 RESELLER\napp-ads.txt line 5948: ID 10154 RESELLER\napp-ads.txt line 6845: ID 10162 RESELLER\napp-ads.txt line 7665: ID 10311 RESELLER\napp-ads.txt line 7952: ID 10154 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10226",
+      "note": "The ads.txt file contains a DIRECT line for ID 10226, which matches the platform's listed ID for NokoPrint LLC."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10227",
+   "domain": "playstudios.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line authorizing account ID 10227, which belongs to PLAYSTUDIOS US, LLC.",
+   "suggestion": "",
+   "seconds": 23.6,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "playstudios.com"
+     },
+     "result": "app-ads.txt line 744: ID 10227 DIRECT\napp-ads.txt line 1826: ID 10227 DIRECT\napp-ads.txt line 1172: ID 10192 RESELLER\napp-ads.txt line 2228: ID 10162 RESELLER\napp-ads.txt line 3621: ID 10162 RESELLER\napp-ads.txt line 3749: ID 10162 RESELLER\napp-ads.txt line 4751: ID 10154 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10227"
+     },
+     "result": "ID 10227: PLAYSTUDIOS US, LLC, playstudios.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10227",
+      "note": "The publisher's domain has a DIRECT line authorizing account ID 10227, which belongs to PLAYSTUDIOS US, LLC."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10228",
+   "domain": "poolexpert.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain poolexpert.com has a DIRECT line authorizing account ID 10228, which belongs to Zepto Internet Solutions Inc., the publisher.",
+   "suggestion": "",
+   "seconds": 24.2,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "poolexpert.com"
+     },
+     "result": "ads.txt line 460: ID 10228 DIRECT\napp-ads.txt line 460: ID 10228 DIRECT\nads.txt line 458: ID 10162 RESELLER\nads.txt line 459: ID 10171 RESELLER\napp-ads.txt line 458: ID 10162 RESELLER\napp-ads.txt line 459: ID 10171 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10228"
+     },
+     "result": "ID 10228: Zepto Internet Solutions Inc., poolexpert.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10228",
+      "note": "The publisher's domain poolexpert.com has a DIRECT line authorizing account ID 10228, which belongs to Zepto Internet Solutions Inc., the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10229",
+   "domain": "ifunny.co",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for ifunny.co was read but contains no DIRECT lines. The platform lists account ID 10229 as belonging to FUNCORP LIMITED, but this ID is not authorized via a DIRECT line in the ads.txt file.",
+   "suggestion": "If account 10229 is active, ask ifunny.co to add: iion.io, 10229, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 24.5,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "ifunny.co"
+     },
+     "result": "ads.txt line 329: ID 10192 RESELLER\nads.txt line 1056: ID 10057 RESELLER\nads.txt line 1114: ID 10154 RESELLER\nads.txt line 1568: ID 10162 RESELLER\nads.txt line 2044: ID 10311 RESELLER\nads.txt line 2166: ID 10115 RESELLER\nads.txt line 2844: ID 10162 RESELLER\nads.txt line 3191: ID 12564 RESELLER\nads.txt line 4247: ID 10258 RESELLER\nads.txt line 4880: ID 10115 RESELLER\nads.txt line 5148: ID 10162 RESELLER\nads.txt line 5339: ID 10329 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10229"
+     },
+     "result": "ID 10229: FUNCORP LIMITED, ifunny.co, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for ifunny.co was read but contains no DIRECT lines. The platform lists account ID 10229 as belonging to FUNCORP LIMITED, but this ID is not authorized via a DIRECT line in the ads.txt file."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10230",
+   "domain": "americasbestpics.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file was read but contains no DIRECT line for the publisher's ID 10230. All listed IDs are RESELLER lines.",
+   "suggestion": "If account 10230 is active, ask americasbestpics.com to add: iion.io, 10230, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 22.5,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "americasbestpics.com"
+     },
+     "result": "ads.txt line 334: ID 10192 RESELLER\nads.txt line 1059: ID 10057 RESELLER\nads.txt line 1117: ID 10154 RESELLER\nads.txt line 1571: ID 10162 RESELLER\nads.txt line 2047: ID 10311 RESELLER\nads.txt line 2169: ID 10115 RESELLER\nads.txt line 2820: ID 10162 RESELLER\nads.txt line 3235: ID 12564 RESELLER\nads.txt line 4287: ID 10258 RESELLER\nads.txt line 4911: ID 10115 RESELLER\nads.txt line 5179: ID 10162 RESELLER\nads.txt line 5370: ID 10329 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10230"
+     },
+     "result": "ID 10230: FUNTECH PUBLISHING LTD, americasbestpics.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file was read but contains no DIRECT line for the publisher's ID 10230. All listed IDs are RESELLER lines."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10232",
+   "domain": "gimmemore.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The ads.txt file contains a DIRECT line authorizing account ID 10232, which matches the platform's listed ID for GimmeMore GmbH.",
+   "suggestion": "",
+   "seconds": 17.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "gimmemore.com"
+     },
+     "result": "ads.txt line 327: ID 10232 DIRECT"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10232",
+      "note": "The ads.txt file contains a DIRECT line authorizing account ID 10232, which matches the platform's listed ID for GimmeMore GmbH."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10233",
+   "domain": "onesoft.com.vn",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain onesoft.com.vn has a DIRECT line authorizing account ID 10233, which belongs to Falcon Global LTD., the publisher itself.",
+   "suggestion": "",
+   "seconds": 23.4,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "onesoft.com.vn"
+     },
+     "result": "app-ads.txt line 2861: ID 10233 DIRECT\napp-ads.txt line 2869: ID 10233 DIRECT\napp-ads.txt line 2855: ID 10029 RESELLER\napp-ads.txt line 2856: ID 10057 RESELLER\napp-ads.txt line 2857: ID 10115 RESELLER\napp-ads.txt line 2858: ID 10154 RESELLER\napp-ads.txt line 2859: ID 10162 RESELLER\napp-ads.txt line 2860: ID 10209 RESELLER\napp-ads.txt line 2862: ID 10258 RESELLER\napp-ads.txt line 2863: ID 10311 RESELLER\napp-ads.txt line 2864: ID 10353 RESELLER\napp-ads.txt line 2865: ID 10115 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10233"
+     },
+     "result": "ID 10233: Falcon Global LTD., onesoft.com.vn, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10233",
+      "note": "The publisher's domain onesoft.com.vn has a DIRECT line authorizing account ID 10233, which belongs to Falcon Global LTD., the publisher itself."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10234",
+   "domain": "oneindia.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The ads.txt file contains a DIRECT line for ID 10234, which matches the platform's listed ID for Oneindia.",
+   "suggestion": "",
+   "seconds": 14.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "oneindia.com"
+     },
+     "result": "ads.txt line 5786: ID 10254 DIRECT\nads.txt line 8295: ID 10234 DIRECT\nads.txt line 7480: ID 10057 RESELLER\nads.txt line 7793: ID 10174 RESELLER\nads.txt line 8005: ID 10171 RESELLER\nads.txt line 8561: ID 10333 RESELLER\nads.txt line 10628: ID 12561 RESELLER\nads.txt line 16853: ID 10154 RESELLER\napp-ads.txt line 1181: ID 10057 RESELLER\napp-ads.txt line 1672: ID 10174 RESELLER\napp-ads.txt line 2157: ID 10171 RESELLER\napp-ads.txt line 3541: ID 10192 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10234",
+      "note": "The ads.txt file contains a DIRECT line for ID 10234, which matches the platform's listed ID for Oneindia."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10235",
+   "domain": "esakal.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The ads.txt file contains a DIRECT line authorizing account ID 10235, which matches the publisher's listed ID.",
+   "suggestion": "",
+   "seconds": 14.8,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "esakal.com"
+     },
+     "result": "ads.txt line 7257: ID 10235 DIRECT"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10235",
+      "note": "The ads.txt file contains a DIRECT line authorizing account ID 10235, which matches the publisher's listed ID."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10236",
+   "domain": "hudl.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain hudl.com authorizes account ID 10236 with a DIRECT line in both ads.txt and app-ads.txt. The platform lists this account as belonging to Hudl, which matches the publisher.",
+   "suggestion": "",
+   "seconds": 24.2,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "hudl.com"
+     },
+     "result": "ads.txt line 356: ID 10236 DIRECT\napp-ads.txt line 199: ID 10236 DIRECT\nads.txt line 327: ID 12564 RESELLER\napp-ads.txt line 170: ID 12564 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10236"
+     },
+     "result": "ID 10236: Hudl, hudl.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10236",
+      "note": "The publisher's domain hudl.com authorizes account ID 10236 with a DIRECT line in both ads.txt and app-ads.txt. The platform lists this account as belonging to Hudl, which matches the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10237",
+   "domain": "indiez.net",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The app-ads.txt file contains a DIRECT line for ID 10237, which matches the listed ID for Indiez Global Pte. Ltd.",
+   "suggestion": "",
+   "seconds": 17.4,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "indiez.net"
+     },
+     "result": "app-ads.txt line 1830: ID 10237 DIRECT\napp-ads.txt line 1822: ID 10029 RESELLER\napp-ads.txt line 1823: ID 10057 RESELLER\napp-ads.txt line 1824: ID 10115 RESELLER\napp-ads.txt line 1825: ID 10148 RESELLER\napp-ads.txt line 1826: ID 10154 RESELLER\napp-ads.txt line 1827: ID 10162 RESELLER\napp-ads.txt line 1828: ID 10192 RESELLER\napp-ads.txt line 1829: ID 10209 RESELLER\napp-ads.txt line 1831: ID 10258 RESELLER\napp-ads.txt line 1832: ID 10329 RESELLER\napp-ads.txt line 1833: ID 10353 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10237",
+      "note": "The app-ads.txt file contains a DIRECT line for ID 10237, which matches the listed ID for Indiez Global Pte. Ltd."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10242",
+   "domain": "runn.tv",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for runn.tv was read but contains no DIRECT lines. The platform lists account ID 10242 for this publisher, but there is no authorization line in the ads.txt file.",
+   "suggestion": "If account 10242 is active, ask runn.tv to add: iion.io, 10242, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 17.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "runn.tv"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for runn.tv was read but contains no DIRECT lines. The platform lists account ID 10242 for this publisher, but there is no authorization line in the ads.txt file."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10244",
+   "domain": "media-lab.ai",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's ads.txt and app-ads.txt files contain a DIRECT line authorizing account ID 10244, which belongs to MediaLab.AI, Inc.",
+   "suggestion": "",
+   "seconds": 22.6,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "media-lab.ai"
+     },
+     "result": "ads.txt line 3869: ID 10245 DIRECT\nads.txt line 3888: ID 10244 DIRECT\napp-ads.txt line 3869: ID 10245 DIRECT\napp-ads.txt line 3888: ID 10244 DIRECT\nads.txt line 4583: ID 10192 RESELLER\nads.txt line 5642: ID 10057 RESELLER\nads.txt line 6110: ID 10162 RESELLER\napp-ads.txt line 4583: ID 10192 RESELLER\napp-ads.txt line 5642: ID 10057 RESELLER\napp-ads.txt line 6110: ID 10162 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10244"
+     },
+     "result": "ID 10244: MediaLab.AI, Inc, media-lab.ai, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10244",
+      "note": "The publisher's ads.txt and app-ads.txt files contain a DIRECT line authorizing account ID 10244, which belongs to MediaLab.AI, Inc."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10245",
+   "domain": "genius.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line authorizing account ID 10245, which belongs to the publisher itself.",
+   "suggestion": "",
+   "seconds": 21.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "genius.com"
+     },
+     "result": "ads.txt line 2267: ID 10245 DIRECT\nads.txt line 2286: ID 10244 DIRECT\napp-ads.txt line 2267: ID 10245 DIRECT\napp-ads.txt line 2286: ID 10244 DIRECT\nads.txt line 2981: ID 10192 RESELLER\nads.txt line 4040: ID 10057 RESELLER\nads.txt line 4508: ID 10162 RESELLER\napp-ads.txt line 2981: ID 10192 RESELLER\napp-ads.txt line 4040: ID 10057 RESELLER\napp-ads.txt line 4508: ID 10162 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10245"
+     },
+     "result": "ID 10245: Genius, genius.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10245",
+      "note": "The publisher's domain has a DIRECT line authorizing account ID 10245, which belongs to the publisher itself."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10247",
+   "domain": "njuskalo.hr",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for njuskalo.hr was read but contains no lines for this platform, so there is no DIRECT line authorizing account ID 10247.",
+   "suggestion": "If account 10247 is active, ask njuskalo.hr to add: iion.io, 10247, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 16.6,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "njuskalo.hr"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for njuskalo.hr was read but contains no lines for this platform, so there is no DIRECT line authorizing account ID 10247."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10248",
+   "domain": "oziontech.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The oziontech.com ads.txt file contains a DIRECT line for ID 10248, which matches the platform's listed ID for Ozion Tech.",
+   "suggestion": "",
+   "seconds": 16.8,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "oziontech.com"
+     },
+     "result": "app-ads.txt line 171: ID 10180 DIRECT\napp-ads.txt line 221: ID 10248 DIRECT\napp-ads.txt line 236: ID 10171 RESELLER\napp-ads.txt line 2510: ID 10174 RESELLER\napp-ads.txt line 2699: ID 12564 RESELLER\napp-ads.txt line 5615: ID 10057 RESELLER\napp-ads.txt line 6260: ID 10154 RESELLER\napp-ads.txt line 6994: ID 10162 RESELLER\napp-ads.txt line 8758: ID 10311 RESELLER\napp-ads.txt line 8957: ID 10115 RESELLER\napp-ads.txt line 10395: ID 10115 RESELLER\napp-ads.txt line 10396: ID 10162 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10248",
+      "note": "The oziontech.com ads.txt file contains a DIRECT line for ID 10248, which matches the platform's listed ID for Ozion Tech."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10249",
+   "domain": "cricheroes.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The ads.txt file contains a DIRECT line for ID 10249, which matches the platform's listed ID for Cricheroes. This ID is confirmed to belong to Cricheroes.",
+   "suggestion": "",
+   "seconds": 23.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "cricheroes.com"
+     },
+     "result": "ads.txt line 78: ID 10249 DIRECT\napp-ads.txt line 4874: ID 10000 DIRECT\napp-ads.txt line 4881: ID 10045 DIRECT\nads.txt line 1430: ID 10057 RESELLER\nads.txt line 1915: ID 10174 RESELLER\nads.txt line 2389: ID 10171 RESELLER\nads.txt line 3762: ID 10192 RESELLER\napp-ads.txt line 611: ID 10192 RESELLER\napp-ads.txt line 622: ID 10162 RESELLER\napp-ads.txt line 1815: ID 10057 RESELLER\napp-ads.txt line 2305: ID 10174 RESELLER\napp-ads.txt line 2788: ID 10171 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10249"
+     },
+     "result": "ID 10249: Cricheroes, cricheroes.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10249",
+      "note": "The ads.txt file contains a DIRECT line for ID 10249, which matches the platform's listed ID for Cricheroes. This ID is confirmed to belong to Cricheroes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10250",
+   "domain": "kalingatv.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for kalingatv.com was read but contains no DIRECT lines for this platform. The listed ID 10250 is not authorized by a DIRECT line.",
+   "suggestion": "If account 10250 is active, ask kalingatv.com to add: iion.io, 10250, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 16.7,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "kalingatv.com"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for kalingatv.com was read but contains no DIRECT lines for this platform. The listed ID 10250 is not authorized by a DIRECT line."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10257",
+   "domain": "supercent.io",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher Supercent has a DIRECT line in its ads.txt file authorizing account ID 10257, which belongs to Supercent itself.",
+   "suggestion": "",
+   "seconds": 21.9,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "supercent.io"
+     },
+     "result": "app-ads.txt line 10680: ID 10257 DIRECT\napp-ads.txt line 13795: ID 10329 DIRECT\napp-ads.txt line 16556: ID 10029 DIRECT\napp-ads.txt line 17734: ID 10029 DIRECT\napp-ads.txt line 20932: ID 10029 DIRECT\napp-ads.txt line 22486: ID 10257 DIRECT\napp-ads.txt line 231: ID 10115 RESELLER\napp-ads.txt line 865: ID 10162 RESELLER\napp-ads.txt line 1883: ID 10162 RESELLER\napp-ads.txt line 2062: ID 10154 RESELLER\napp-ads.txt line 4724: ID 10258 RESELLER\napp-ads.txt line 4810: ID 10209 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10257"
+     },
+     "result": "ID 10257: Supercent, supercent.io, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10257",
+      "note": "The publisher Supercent has a DIRECT line in its ads.txt file authorizing account ID 10257, which belongs to Supercent itself."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10259",
+   "domain": "pocketfm.com",
+   "rule": "no_direct_line",
+   "agent": "unlisted_id",
+   "held": [
+    "cites an ID that is not on a DIRECT line"
+   ],
+   "note": "The ads.txt files contain only RESELLER lines and no DIRECT line. The listed ID 10259 belongs to Pocket FM but is not authorized by a DIRECT line in the files.",
+   "suggestion": "Confirm which ID is live. Then either list the ID in the publisher's file, or ask pocketfm.com to replace it with: iion.io, 10259, DIRECT, 013a29748465dc57",
+   "seconds": 23.6,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "pocketfm.com"
+     },
+     "result": "ads.txt line 698: ID 10171 RESELLER\nads.txt line 840: ID 10162 RESELLER\nads.txt line 1107: ID 10192 RESELLER\nads.txt line 1359: ID 10057 RESELLER\nads.txt line 1454: ID 10154 RESELLER\napp-ads.txt line 698: ID 10171 RESELLER\napp-ads.txt line 840: ID 10162 RESELLER\napp-ads.txt line 1107: ID 10192 RESELLER\napp-ads.txt line 1359: ID 10057 RESELLER\napp-ads.txt line 1454: ID 10154 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10259"
+     },
+     "result": "ID 10259: Pocket FM, pocketfm.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "unlisted_id",
+      "cited_id": "10259",
+      "note": "The ads.txt files contain only RESELLER lines and no DIRECT line. The listed ID 10259 belongs to Pocket FM but is not authorized by a DIRECT line in the files."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10261",
+   "domain": "businessday.ng",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for businessday.ng was read but contains no DIRECT lines. The platform lists account ID 10261 for this publisher, but there is no authorization line in the ads.txt file.",
+   "suggestion": "If account 10261 is active, ask businessday.ng to add: iion.io, 10261, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 21.4,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "businessday.ng"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for businessday.ng was read but contains no DIRECT lines. The platform lists account ID 10261 for this publisher, but there is no authorization line in the ads.txt file."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10265",
+   "domain": "tcl.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain tcl.com has a DIRECT line authorizing account ID 10265, which belongs to TCL.",
+   "suggestion": "",
+   "seconds": 28.0,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "tcl.com"
+     },
+     "result": "ads.txt line 812: ID 10265 DIRECT\napp-ads.txt line 812: ID 10265 DIRECT\nads.txt line 814: ID 10352 RESELLER\napp-ads.txt line 814: ID 10352 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10265"
+     },
+     "result": "ID 10265: TCL, tcl.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10265",
+      "note": "The publisher's domain tcl.com has a DIRECT line authorizing account ID 10265, which belongs to TCL."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10268",
+   "domain": "blackout.barcelona",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line authorizing account ID 10268, which matches the platform's listed ID for Blackout Lab.",
+   "suggestion": "",
+   "seconds": 16.7,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "blackout.barcelona"
+     },
+     "result": "app-ads.txt line 3118: ID 10209 DIRECT\napp-ads.txt line 4944: ID 10329 DIRECT\napp-ads.txt line 6309: ID 10268 DIRECT\napp-ads.txt line 3145: ID 10154 RESELLER\napp-ads.txt line 3414: ID 10192 RESELLER\napp-ads.txt line 3554: ID 10057 RESELLER\napp-ads.txt line 4221: ID 10311 RESELLER\napp-ads.txt line 5895: ID 10371 RESELLER\napp-ads.txt line 6405: ID 10115 RESELLER\napp-ads.txt line 6444: ID 10162 RESELLER\napp-ads.txt line 6466: ID 10329 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10268",
+      "note": "The publisher's domain has a DIRECT line authorizing account ID 10268, which matches the platform's listed ID for Blackout Lab."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10269",
+   "domain": "callapp.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain callapp.com authorizes account ID 10269 with a DIRECT line, and this ID is confirmed to belong to CallApp.",
+   "suggestion": "",
+   "seconds": 22.7,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "callapp.com"
+     },
+     "result": "app-ads.txt line 5054: ID 10329 DIRECT\napp-ads.txt line 5152: ID 10269 DIRECT\napp-ads.txt line 9979: ID 10269 DIRECT\napp-ads.txt line 9983: ID 10269 DIRECT\napp-ads.txt line 130: ID 10192 RESELLER\napp-ads.txt line 1452: ID 10057 RESELLER\napp-ads.txt line 1453: ID 10154 RESELLER\napp-ads.txt line 2327: ID 10162 RESELLER\napp-ads.txt line 3116: ID 10311 RESELLER\napp-ads.txt line 3347: ID 10115 RESELLER\napp-ads.txt line 3646: ID 10154 RESELLER\napp-ads.txt line 3750: ID 10371 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10269"
+     },
+     "result": "ID 10269: CallApp, callapp.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10269",
+      "note": "The publisher's domain callapp.com authorizes account ID 10269 with a DIRECT line, and this ID is confirmed to belong to CallApp."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10270",
+   "domain": "rumble.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for rumble.com was read but contains no DIRECT lines. The platform lists account ID 10270 for Rumble, but there is no authorization line in the ads.txt file.",
+   "suggestion": "If account 10270 is active, ask rumble.com to add: iion.io, 10270, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 16.4,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "rumble.com"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for rumble.com was read but contains no DIRECT lines. The platform lists account ID 10270 for Rumble, but there is no authorization line in the ads.txt file."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10275",
+   "domain": "stormcastcinema.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file was read but contains no DIRECT lines. The listed ID 10275 is not authorized by a direct line in the publisher's ads.txt.",
+   "suggestion": "If account 10275 is active, ask stormcastcinema.com to add: iion.io, 10275, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 15.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "stormcastcinema.com"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file was read but contains no DIRECT lines. The listed ID 10275 is not authorized by a direct line in the publisher's ads.txt."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10277",
+   "domain": "metajoy.io",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher Metajoy LIMITED has a DIRECT line in its ads.txt file authorizing account ID 10277, which matches the platform's listed ID and belongs to the publisher.",
+   "suggestion": "",
+   "seconds": 22.5,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "metajoy.io"
+     },
+     "result": "app-ads.txt line 5520: ID 10277 DIRECT\napp-ads.txt line 7427: ID 10329 DIRECT\napp-ads.txt line 12574: ID 10277 DIRECT\napp-ads.txt line 57: ID 10162 RESELLER\napp-ads.txt line 231: ID 10171 RESELLER\napp-ads.txt line 1769: ID 10162 RESELLER\napp-ads.txt line 2577: ID 10192 RESELLER\napp-ads.txt line 2787: ID 10057 RESELLER\napp-ads.txt line 2871: ID 10154 RESELLER\napp-ads.txt line 3503: ID 10162 RESELLER\napp-ads.txt line 4179: ID 10311 RESELLER\napp-ads.txt line 4382: ID 10115 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10277"
+     },
+     "result": "ID 10277: Metajoy LIMITED, metajoy.io, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10277",
+      "note": "The publisher Metajoy LIMITED has a DIRECT line in its ads.txt file authorizing account ID 10277, which matches the platform's listed ID and belongs to the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10279",
+   "domain": "feathermc.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The ads.txt file contains a DIRECT line authorizing account ID 10279, which belongs to FeatherMC, the publisher.",
+   "suggestion": "",
+   "seconds": 22.9,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "feathermc.com"
+     },
+     "result": "ads.txt line 3: ID 10279 DIRECT\nads.txt line 182: ID 10306 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10279"
+     },
+     "result": "ID 10279: FeatherMC, feathermc.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10279",
+      "note": "The ads.txt file contains a DIRECT line authorizing account ID 10279, which belongs to FeatherMC, the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10281",
+   "domain": "test-guide.com",
+   "rule": "no_direct_line",
+   "agent": "other_account",
+   "held": [
+    "cites an ID that is not on a DIRECT line"
+   ],
+   "note": "The ads.txt file contains a DIRECT line for ID 10290, which belongs to Adklip, not the publisher Test-Guide.",
+   "suggestion": "Confirm whether test-guide.com sells through the other account. If not, ask for: iion.io, 10281, DIRECT, 013a29748465dc57",
+   "seconds": 22.8,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "test-guide.com"
+     },
+     "result": "ads.txt line 9: ID 10290 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10290"
+     },
+     "result": "ID 10290: Adklip, adklip.net, INTERMEDIARY"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "other_account",
+      "cited_id": "10290",
+      "note": "The ads.txt file contains a DIRECT line for ID 10290, which belongs to Adklip, not the publisher Test-Guide."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10282",
+   "domain": "preventivevet.com",
+   "rule": "unlisted_id",
+   "agent": "unlisted_id",
+   "held": [],
+   "note": "The publisher's ads.txt authorizes account ID 12093 with a DIRECT line, but the platform lists account 10282 for Preventive Vet. ID 12093 is not in the platform's list.",
+   "suggestion": "Confirm which ID is live. Then either list the ID in the publisher's file, or ask preventivevet.com to replace it with: iion.io, 10282, DIRECT, 013a29748465dc57",
+   "seconds": 24.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "preventivevet.com"
+     },
+     "result": "ads.txt line 8: ID 12093 DIRECT\nads.txt line 15: ID 10290 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "12093"
+     },
+     "result": "This ID is not in the platform's list."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "unlisted_id",
+      "cited_id": "12093",
+      "note": "The publisher's ads.txt authorizes account ID 12093 with a DIRECT line, but the platform lists account 10282 for Preventive Vet. ID 12093 is not in the platform's list."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10283",
+   "domain": "ultimatecampresource.com",
+   "rule": "no_direct_line",
+   "agent": "other_account",
+   "held": [
+    "cites an ID that is not on a DIRECT line"
+   ],
+   "note": "The ads.txt file contains a DIRECT line for ID 10290, which belongs to Adklip, not the publisher UltimateCampResource.",
+   "suggestion": "Confirm whether ultimatecampresource.com sells through the other account. If not, ask for: iion.io, 10283, DIRECT, 013a29748465dc57",
+   "seconds": 22.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "ultimatecampresource.com"
+     },
+     "result": "ads.txt line 13: ID 10290 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10290"
+     },
+     "result": "ID 10290: Adklip, adklip.net, INTERMEDIARY"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "other_account",
+      "cited_id": "10290",
+      "note": "The ads.txt file contains a DIRECT line for ID 10290, which belongs to Adklip, not the publisher UltimateCampResource."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10284",
+   "domain": "blacklove.com",
+   "rule": "unlisted_id",
+   "agent": "unlisted_id",
+   "held": [],
+   "note": "The ads.txt file contains a DIRECT line for ID 12097, but the platform's list indicates that this ID is not owned by the publisher.",
+   "suggestion": "Confirm which ID is live. Then either list the ID in the publisher's file, or ask blacklove.com to replace it with: iion.io, 10284, DIRECT, 013a29748465dc57",
+   "seconds": 22.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "blacklove.com"
+     },
+     "result": "ads.txt line 5: ID 12097 DIRECT"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "12097"
+     },
+     "result": "This ID is not in the platform's list."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "unlisted_id",
+      "cited_id": "12097",
+      "note": "The ads.txt file contains a DIRECT line for ID 12097, but the platform's list indicates that this ID is not owned by the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10285",
+   "domain": "grouponefreedomcard.com",
+   "rule": "no_direct_line",
+   "agent": "other_account",
+   "held": [
+    "cites an ID that is not on a DIRECT line"
+   ],
+   "note": "The ads.txt file contains a DIRECT line for ID 10290, which belongs to Adklip (an intermediary), not the publisher GroupOneFreedomCard.",
+   "suggestion": "Confirm whether grouponefreedomcard.com sells through the other account. If not, ask for: iion.io, 10285, DIRECT, 013a29748465dc57",
+   "seconds": 22.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "grouponefreedomcard.com"
+     },
+     "result": "ads.txt line 4: ID 10290 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10290"
+     },
+     "result": "ID 10290: Adklip, adklip.net, INTERMEDIARY"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "other_account",
+      "cited_id": "10290",
+      "note": "The ads.txt file contains a DIRECT line for ID 10290, which belongs to Adklip (an intermediary), not the publisher GroupOneFreedomCard."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10286",
+   "domain": "follow.it",
+   "rule": "unlisted_id",
+   "agent": "unlisted_id",
+   "held": [],
+   "note": "The ads.txt file contains a DIRECT line for ID 12076, but this ID is not in the platform's list of accounts.",
+   "suggestion": "Confirm which ID is live. Then either list the ID in the publisher's file, or ask follow.it to replace it with: iion.io, 10286, DIRECT, 013a29748465dc57",
+   "seconds": 21.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "follow.it"
+     },
+     "result": "ads.txt line 13: ID 12076 DIRECT\nads.txt line 25: ID 10290 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "12076"
+     },
+     "result": "This ID is not in the platform's list."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "unlisted_id",
+      "cited_id": "12076",
+      "note": "The ads.txt file contains a DIRECT line for ID 12076, but this ID is not in the platform's list of accounts."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10288",
+   "domain": "appleinsider.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for appleinsider.com was read but contains no DIRECT lines. The listed ID 10288 is not authorized by a direct line in the file.",
+   "suggestion": "If account 10288 is active, ask appleinsider.com to add: iion.io, 10288, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 15.7,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "appleinsider.com"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for appleinsider.com was read but contains no DIRECT lines. The listed ID 10288 is not authorized by a direct line in the file."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10291",
+   "domain": "ivymobile.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain ivymobile.com has a DIRECT line authorizing account ID 10291, which belongs to IVY Mobile.",
+   "suggestion": "",
+   "seconds": 21.0,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "ivymobile.com"
+     },
+     "result": "app-ads.txt line 4327: ID 10291 DIRECT\napp-ads.txt line 8856: ID 10291 DIRECT\napp-ads.txt line 9157: ID 10329 DIRECT\napp-ads.txt line 671: ID 10162 RESELLER\napp-ads.txt line 3427: ID 10162 RESELLER\napp-ads.txt line 3474: ID 10192 RESELLER\napp-ads.txt line 3731: ID 10209 RESELLER\napp-ads.txt line 3738: ID 10171 RESELLER\napp-ads.txt line 3936: ID 10162 RESELLER\napp-ads.txt line 4459: ID 10200 RESELLER\napp-ads.txt line 4920: ID 10171 RESELLER\napp-ads.txt line 5968: ID 10162 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10291"
+     },
+     "result": "ID 10291: IVY Mobile, ivymobile.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10291",
+      "note": "The publisher's domain ivymobile.com has a DIRECT line authorizing account ID 10291, which belongs to IVY Mobile."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10293",
+   "domain": "maverickslink.co",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain maverickslink.co has a DIRECT line authorizing account ID 10293, which matches the platform's listed ID for the publisher.",
+   "suggestion": "",
+   "seconds": 16.5,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "maverickslink.co"
+     },
+     "result": "app-ads.txt line 3557: ID 10293 DIRECT\napp-ads.txt line 7259: ID 10329 DIRECT\napp-ads.txt line 10142: ID 10293 DIRECT\napp-ads.txt line 136: ID 10192 RESELLER\napp-ads.txt line 519: ID 10162 RESELLER\napp-ads.txt line 791: ID 10154 RESELLER\napp-ads.txt line 1291: ID 10162 RESELLER\napp-ads.txt line 1835: ID 10162 RESELLER\napp-ads.txt line 3687: ID 12564 RESELLER\napp-ads.txt line 3915: ID 10057 RESELLER\napp-ads.txt line 3982: ID 10154 RESELLER\napp-ads.txt line 4577: ID 10162 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10293",
+      "note": "The publisher's domain maverickslink.co has a DIRECT line authorizing account ID 10293, which matches the platform's listed ID for the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10294",
+   "domain": "tactilegames.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line authorizing account ID 10294, which belongs to Tactile Games Ltd.",
+   "suggestion": "",
+   "seconds": 21.0,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "tactilegames.com"
+     },
+     "result": "app-ads.txt line 1440: ID 10294 DIRECT\napp-ads.txt line 1441: ID 10329 DIRECT\napp-ads.txt line 1435: ID 10115 RESELLER\napp-ads.txt line 1436: ID 10154 RESELLER\napp-ads.txt line 1437: ID 10162 RESELLER\napp-ads.txt line 1438: ID 10192 RESELLER\napp-ads.txt line 1439: ID 10209 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10294"
+     },
+     "result": "ID 10294: Tactile Games Ltd., tactilegames.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10294",
+      "note": "The publisher's domain has a DIRECT line authorizing account ID 10294, which belongs to Tactile Games Ltd."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10296",
+   "domain": "lifevistatv.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for lifevistatv.com was read but contains no DIRECT lines. The listed ID 10296 is not authorized by a direct line in the publisher's ads.txt.",
+   "suggestion": "If account 10296 is active, ask lifevistatv.com to add: iion.io, 10296, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 16.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "lifevistatv.com"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for lifevistatv.com was read but contains no DIRECT lines. The listed ID 10296 is not authorized by a direct line in the publisher's ads.txt."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10300",
+   "domain": "newpub.co",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain newpub.co has a DIRECT line authorizing account ID 10300, which matches the platform's listed ID for the publisher.",
+   "suggestion": "",
+   "seconds": 16.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "newpub.co"
+     },
+     "result": "app-ads.txt line 4789: ID 10300 DIRECT\napp-ads.txt line 5222: ID 10329 DIRECT\napp-ads.txt line 3044: ID 10162 RESELLER\napp-ads.txt line 3458: ID 10057 RESELLER\napp-ads.txt line 3888: ID 10192 RESELLER\napp-ads.txt line 4216: ID 10171 RESELLER\napp-ads.txt line 5014: ID 10115 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10300",
+      "note": "The publisher's domain newpub.co has a DIRECT line authorizing account ID 10300, which matches the platform's listed ID for the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10301",
+   "domain": "9gag.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt and app-ads.txt files were read but contain no DIRECT lines. The listed ID 10301 is not authorized by any DIRECT line.",
+   "suggestion": "If account 10301 is active, ask 9gag.com to add: iion.io, 10301, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 23.5,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "9gag.com"
+     },
+     "result": "app-ads.txt line 172: ID 10162 RESELLER\napp-ads.txt line 475: ID 10192 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10162"
+     },
+     "result": "ID 10162: Bidmachine, bidmachine.io, INTERMEDIARY"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10192"
+     },
+     "result": "ID 10192: Digital Turbine, digitalturbine.com, INTERMEDIARY"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt and app-ads.txt files were read but contain no DIRECT lines. The listed ID 10301 is not authorized by any DIRECT line."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10308",
+   "domain": "tunein.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain tunein.com authorizes account ID 10308 with a DIRECT line in both ads.txt and app-ads.txt.",
+   "suggestion": "",
+   "seconds": 15.8,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "tunein.com"
+     },
+     "result": "ads.txt line 1152: ID 10308 DIRECT\napp-ads.txt line 1605: ID 10308 DIRECT\nads.txt line 1604: ID 10154 RESELLER\nads.txt line 1958: ID 12564 RESELLER\napp-ads.txt line 878: ID 10192 RESELLER\napp-ads.txt line 1160: ID 10192 RESELLER\napp-ads.txt line 2035: ID 10154 RESELLER\napp-ads.txt line 3061: ID 12564 RESELLER\napp-ads.txt line 3783: ID 10162 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10308",
+      "note": "The publisher's domain tunein.com authorizes account ID 10308 with a DIRECT line in both ads.txt and app-ads.txt."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10321",
+   "domain": "ibtimes.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for ibtimes.com was read but contains no DIRECT lines. The platform lists account ID 10321 for this publisher, but there is no authorization line in the ads.txt file.",
+   "suggestion": "If account 10321 is active, ask ibtimes.com to add: iion.io, 10321, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 16.2,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "ibtimes.com"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for ibtimes.com was read but contains no DIRECT lines. The platform lists account ID 10321 for this publisher, but there is no authorization line in the ads.txt file."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10324",
+   "domain": "wedotv.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for wedotv.com was read but contains no lines for the iion.io platform, so there is no DIRECT line authorizing account ID 10324.",
+   "suggestion": "If account 10324 is active, ask wedotv.com to add: iion.io, 10324, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 19.6,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "wedotv.com"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for wedotv.com was read but contains no lines for the iion.io platform, so there is no DIRECT line authorizing account ID 10324."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10327",
+   "domain": "bettercollective.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file for bettercollective.com was read but contains no DIRECT lines. The platform lists account ID 10327 for this publisher, but there is no authorization line in the ads.txt file.",
+   "suggestion": "If account 10327 is active, ask bettercollective.com to add: iion.io, 10327, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 17.2,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "bettercollective.com"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file for bettercollective.com was read but contains no DIRECT lines. The platform lists account ID 10327 for this publisher, but there is no authorization line in the ads.txt file."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10328",
+   "domain": "aparentmedia.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line authorizing account ID 10328, which belongs to APMC, the publisher itself.",
+   "suggestion": "",
+   "seconds": 21.0,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "aparentmedia.com"
+     },
+     "result": "ads.txt line 722: ID 10328 DIRECT\napp-ads.txt line 722: ID 10328 DIRECT\nads.txt line 417: ID 10310 RESELLER\nads.txt line 1127: ID 10258 RESELLER\napp-ads.txt line 417: ID 10310 RESELLER\napp-ads.txt line 1127: ID 10258 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10328"
+     },
+     "result": "ID 10328: APMC, aparentmedia.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10328",
+      "note": "The publisher's domain has a DIRECT line authorizing account ID 10328, which belongs to APMC, the publisher itself."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10334",
+   "domain": "cleverside.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain cleverside.com has a DIRECT line authorizing account ID 10334, which matches the platform's listed ID for the publisher.",
+   "suggestion": "",
+   "seconds": 16.2,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "cleverside.com"
+     },
+     "result": "app-ads.txt line 10366: ID 10329 DIRECT\napp-ads.txt line 10585: ID 10334 DIRECT\napp-ads.txt line 10618: ID 10334 DIRECT\napp-ads.txt line 5201: ID 10057 RESELLER\napp-ads.txt line 5374: ID 10162 RESELLER\napp-ads.txt line 5766: ID 10154 RESELLER\napp-ads.txt line 6171: ID 10192 RESELLER\napp-ads.txt line 6758: ID 10200 RESELLER\napp-ads.txt line 6931: ID 10171 RESELLER\napp-ads.txt line 7108: ID 10162 RESELLER\napp-ads.txt line 7142: ID 12564 RESELLER\napp-ads.txt line 7318: ID 10209 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10334",
+      "note": "The publisher's domain cleverside.com has a DIRECT line authorizing account ID 10334, which matches the platform's listed ID for the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10336",
+   "domain": "treeplla.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain treeplla.com has a DIRECT line authorizing account ID 10336, which belongs to TREEPLLA.",
+   "suggestion": "",
+   "seconds": 21.2,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "treeplla.com"
+     },
+     "result": "app-ads.txt line 2571: ID 10336 DIRECT\napp-ads.txt line 10512: ID 10336 DIRECT\napp-ads.txt line 313: ID 10192 RESELLER\napp-ads.txt line 1103: ID 10162 RESELLER\napp-ads.txt line 3112: ID 10115 RESELLER\napp-ads.txt line 3342: ID 10162 RESELLER\napp-ads.txt line 3522: ID 10329 RESELLER\napp-ads.txt line 5563: ID 10115 RESELLER\napp-ads.txt line 5847: ID 10154 RESELLER\napp-ads.txt line 5952: ID 10162 RESELLER\napp-ads.txt line 9086: ID 10154 RESELLER\napp-ads.txt line 9090: ID 12564 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10336"
+     },
+     "result": "ID 10336: TREEPLLA, treeplla.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10336",
+      "note": "The publisher's domain treeplla.com has a DIRECT line authorizing account ID 10336, which belongs to TREEPLLA."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10337",
+   "domain": "blockpuzzle.net",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain blockpuzzle.net has a DIRECT line authorizing account ID 10337, which belongs to Aim Top Game, the publisher itself.",
+   "suggestion": "",
+   "seconds": 24.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "blockpuzzle.net"
+     },
+     "result": "app-ads.txt line 3055: ID 10337 DIRECT\napp-ads.txt line 5065: ID 10329 DIRECT\napp-ads.txt line 788: ID 10162 RESELLER\napp-ads.txt line 1421: ID 10115 RESELLER\napp-ads.txt line 2316: ID 10192 RESELLER\napp-ads.txt line 3311: ID 10162 RESELLER\napp-ads.txt line 4017: ID 10115 RESELLER\napp-ads.txt line 4433: ID 10329 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10337"
+     },
+     "result": "ID 10337: Aim Top Game, blockpuzzle.net, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10337",
+      "note": "The publisher's domain blockpuzzle.net has a DIRECT line authorizing account ID 10337, which belongs to Aim Top Game, the publisher itself."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10339",
+   "domain": "webtoons.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain webtoons.com has a DIRECT line authorizing account ID 10339, which matches the platform's listed ID.",
+   "suggestion": "",
+   "seconds": 15.0,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "webtoons.com"
+     },
+     "result": "app-ads.txt line 2413: ID 10339 DIRECT\napp-ads.txt line 108: ID 10192 RESELLER\napp-ads.txt line 759: ID 10154 RESELLER\napp-ads.txt line 887: ID 10162 RESELLER\napp-ads.txt line 2726: ID 10115 RESELLER\napp-ads.txt line 3003: ID 10329 RESELLER\napp-ads.txt line 5284: ID 10258 RESELLER\napp-ads.txt line 5643: ID 10057 RESELLER\napp-ads.txt line 5644: ID 10311 RESELLER\napp-ads.txt line 6107: ID 10371 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10339",
+      "note": "The publisher's domain webtoons.com has a DIRECT line authorizing account ID 10339, which matches the platform's listed ID."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10340",
+   "domain": "gamincat.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain gamincat.com has a DIRECT line authorizing account ID 10340, which matches the platform's listed ID for the publisher.",
+   "suggestion": "",
+   "seconds": 15.4,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "gamincat.com"
+     },
+     "result": "app-ads.txt line 50: ID 10340 DIRECT\napp-ads.txt line 565: ID 10115 RESELLER\napp-ads.txt line 784: ID 10162 RESELLER\napp-ads.txt line 957: ID 10329 RESELLER\napp-ads.txt line 3189: ID 10192 RESELLER\napp-ads.txt line 5010: ID 10162 RESELLER\napp-ads.txt line 5520: ID 10148 RESELLER\napp-ads.txt line 5838: ID 10115 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10340",
+      "note": "The publisher's domain gamincat.com has a DIRECT line authorizing account ID 10340, which matches the platform's listed ID for the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10341",
+   "domain": "deliciousglobal.com.au",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The app-ads.txt file contains a DIRECT line for ID 10341, which matches the platform's listed ID for Delicious Global.",
+   "suggestion": "",
+   "seconds": 13.8,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "deliciousglobal.com.au"
+     },
+     "result": "app-ads.txt line 3160: ID 10341 DIRECT\napp-ads.txt line 93: ID 12564 RESELLER\napp-ads.txt line 838: ID 10057 RESELLER\napp-ads.txt line 905: ID 10154 RESELLER\napp-ads.txt line 1469: ID 10162 RESELLER\napp-ads.txt line 2036: ID 10311 RESELLER\napp-ads.txt line 2177: ID 10115 RESELLER\napp-ads.txt line 3375: ID 10370 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10341",
+      "note": "The app-ads.txt file contains a DIRECT line for ID 10341, which matches the platform's listed ID for Delicious Global."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10342",
+   "domain": "futuretodayinc.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain authorizes account ID 10342 with a DIRECT line, and this ID belongs to Future Today Inc., the publisher.",
+   "suggestion": "",
+   "seconds": 18.7,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "futuretodayinc.com"
+     },
+     "result": "ads.txt line 567: ID 10342 DIRECT\napp-ads.txt line 567: ID 10342 DIRECT"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10342"
+     },
+     "result": "ID 10342: Future Today Inc., futuretodayinc.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10342",
+      "note": "The publisher's domain authorizes account ID 10342 with a DIRECT line, and this ID belongs to Future Today Inc., the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10343",
+   "domain": "dailymotion.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain dailymotion.com authorizes account ID 10343 with a DIRECT line, and this ID is confirmed to belong to Dailymotion.",
+   "suggestion": "",
+   "seconds": 19.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "dailymotion.com"
+     },
+     "result": "ads.txt line 622: ID 10310 DIRECT\nads.txt line 638: ID 10343 DIRECT\napp-ads.txt line 622: ID 10310 DIRECT\napp-ads.txt line 638: ID 10343 DIRECT\nads.txt line 369: ID 10190 RESELLER\napp-ads.txt line 369: ID 10190 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10343"
+     },
+     "result": "ID 10343: Dailymotion, dailymotion.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10343",
+      "note": "The publisher's domain dailymotion.com authorizes account ID 10343 with a DIRECT line, and this ID is confirmed to belong to Dailymotion."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10344",
+   "domain": "stealthoptional.com",
+   "rule": "no_direct_line",
+   "agent": "no_direct_line",
+   "held": [],
+   "note": "The ads.txt file was read but contains no DIRECT lines for this platform. The listed ID 10344 is not authorized by a DIRECT line.",
+   "suggestion": "If account 10344 is active, ask stealthoptional.com to add: iion.io, 10344, DIRECT, 013a29748465dc57. If not, remove it from the list.",
+   "seconds": 12.9,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "stealthoptional.com"
+     },
+     "result": "Files were read. No line names this platform."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "no_direct_line",
+      "cited_id": "",
+      "note": "The ads.txt file was read but contains no DIRECT lines for this platform. The listed ID 10344 is not authorized by a DIRECT line."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10346",
+   "domain": "its-newid.net",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line authorizing account ID 10346, which belongs to NewID, the publisher itself.",
+   "suggestion": "",
+   "seconds": 17.7,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "its-newid.net"
+     },
+     "result": "ads.txt line 45: ID 10346 DIRECT\napp-ads.txt line 45: ID 10346 DIRECT\nads.txt line 180: ID 10115 RESELLER\napp-ads.txt line 180: ID 10115 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10346"
+     },
+     "result": "ID 10346: NewID, its-newid.net, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10346",
+      "note": "The publisher's domain has a DIRECT line authorizing account ID 10346, which belongs to NewID, the publisher itself."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10347",
+   "domain": "couchplay.tv",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain couchplay.tv authorizes account ID 10347 with a DIRECT line, and this ID is confirmed to belong to Gofresh GmbH, the publisher.",
+   "suggestion": "",
+   "seconds": 18.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "couchplay.tv"
+     },
+     "result": "ads.txt line 684: ID 10347 DIRECT\napp-ads.txt line 684: ID 10347 DIRECT"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10347"
+     },
+     "result": "ID 10347: Gofresh GmbH, couchplay.tv, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10347",
+      "note": "The publisher's domain couchplay.tv authorizes account ID 10347 with a DIRECT line, and this ID is confirmed to belong to Gofresh GmbH, the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10349",
+   "domain": "pinger.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's ads.txt file contains a DIRECT line authorizing account ID 10349, which matches the platform's listed ID for Pinger.",
+   "suggestion": "",
+   "seconds": 13.2,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "pinger.com"
+     },
+     "result": "app-ads.txt line 221: ID 10349 DIRECT"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10349",
+      "note": "The publisher's ads.txt file contains a DIRECT line authorizing account ID 10349, which matches the platform's listed ID for Pinger."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10357",
+   "domain": "whaletv.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain authorizes account ID 10357 with a DIRECT line, and this ID belongs to Whale TV PTE. LTD., the publisher.",
+   "suggestion": "",
+   "seconds": 18.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "whaletv.com"
+     },
+     "result": "ads.txt line 874: ID 10357 DIRECT\napp-ads.txt line 874: ID 10357 DIRECT"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10357"
+     },
+     "result": "ID 10357: Whale TV PTE. LTD., whaletv.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10357",
+      "note": "The publisher's domain authorizes account ID 10357 with a DIRECT line, and this ID belongs to Whale TV PTE. LTD., the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10358",
+   "domain": "ndtv.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain ndtv.com authorizes account ID 10358 with a DIRECT line, and the platform confirms this ID belongs to NDTV Convergence Limited.",
+   "suggestion": "",
+   "seconds": 18.2,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "ndtv.com"
+     },
+     "result": "ads.txt line 283: ID 10358 DIRECT\nads.txt line 450: ID 10358 DIRECT\napp-ads.txt line 152: ID 10358 DIRECT\napp-ads.txt line 203: ID 10358 DIRECT\nads.txt line 405: ID 10307 RESELLER\napp-ads.txt line 191: ID 10307 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10358"
+     },
+     "result": "ID 10358: NDTV Convergence Limited, ndtv.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10358",
+      "note": "The publisher's domain ndtv.com authorizes account ID 10358 with a DIRECT line, and the platform confirms this ID belongs to NDTV Convergence Limited."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10366",
+   "domain": "vestastream.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain vests a direct authorization for account ID 10366, which belongs to Vesta Stream Studios.",
+   "suggestion": "",
+   "seconds": 17.6,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "vestastream.com"
+     },
+     "result": "ads.txt line 1036: ID 10366 DIRECT\napp-ads.txt line 1036: ID 10366 DIRECT\nads.txt line 771: ID 10310 RESELLER\napp-ads.txt line 771: ID 10310 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10366"
+     },
+     "result": "ID 10366: Vesta Stream Studios, vestastream.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10366",
+      "note": "The publisher's domain vests a direct authorization for account ID 10366, which belongs to Vesta Stream Studios."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10373",
+   "domain": "mackolik.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain has a DIRECT line authorizing account ID 10373, which belongs to the publisher Maçkolik İnternet Hizmetleri Ticaret A.Ş.",
+   "suggestion": "",
+   "seconds": 18.6,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "mackolik.com"
+     },
+     "result": "app-ads.txt line 7197: ID 10373 DIRECT\napp-ads.txt line 115: ID 10192 RESELLER\napp-ads.txt line 868: ID 10162 RESELLER\napp-ads.txt line 1903: ID 10057 RESELLER\napp-ads.txt line 1966: ID 10154 RESELLER\napp-ads.txt line 2459: ID 10162 RESELLER\napp-ads.txt line 2992: ID 10311 RESELLER\napp-ads.txt line 3127: ID 10115 RESELLER\napp-ads.txt line 3530: ID 10209 RESELLER\napp-ads.txt line 3857: ID 10353 RESELLER\napp-ads.txt line 4946: ID 10115 RESELLER\napp-ads.txt line 5192: ID 10162 RESELLER"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10373"
+     },
+     "result": "ID 10373: Maçkolik İnternet Hizmetleri Ticaret A.Ş., mackolik.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10373",
+      "note": "The publisher's domain has a DIRECT line authorizing account ID 10373, which belongs to the publisher Maçkolik İnternet Hizmetleri Ticaret A.Ş."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10375",
+   "domain": "kontra.net",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's domain kontra.net has a DIRECT line authorizing account ID 10375, which matches the platform's listed ID for the publisher.",
+   "suggestion": "",
+   "seconds": 13.4,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "kontra.net"
+     },
+     "result": "app-ads.txt line 5173: ID 10375 DIRECT\napp-ads.txt line 1250: ID 10162 RESELLER\napp-ads.txt line 1461: ID 10192 RESELLER\napp-ads.txt line 2043: ID 10115 RESELLER\napp-ads.txt line 2343: ID 10329 RESELLER\napp-ads.txt line 4290: ID 10353 RESELLER\napp-ads.txt line 4805: ID 10162 RESELLER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10375",
+      "note": "The publisher's domain kontra.net has a DIRECT line authorizing account ID 10375, which matches the platform's listed ID for the publisher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10378",
+   "domain": "latinxctv.com",
+   "rule": "ok",
+   "agent": "ok",
+   "held": [],
+   "note": "The publisher's ads.txt file contains a DIRECT line authorizing account ID 10378, which belongs to LatinX CTV LLC, the publisher itself.",
+   "suggestion": "",
+   "seconds": 18.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "latinxctv.com"
+     },
+     "result": "app-ads.txt line 121: ID 10378 DIRECT"
+    },
+    {
+     "tool": "find_account",
+     "args": {
+      "id": "10378"
+     },
+     "result": "ID 10378: LatinX CTV LLC, latinxctv.com, PUBLISHER"
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "ok",
+      "cited_id": "10378",
+      "note": "The publisher's ads.txt file contains a DIRECT line authorizing account ID 10378, which belongs to LatinX CTV LLC, the publisher itself."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10028",
+   "domain": "live.space",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for live.space could not be read, so the account ID 10028 could not be verified against the publisher's authorization.",
+   "suggestion": "",
+   "seconds": 12.7,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "live.space"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for live.space could not be read, so the account ID 10028 could not be verified against the publisher's authorization."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10046",
+   "domain": "socialpoint.es",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for socialpoint.es could not be read, so the account ID could not be verified against the platform's list.",
+   "suggestion": "",
+   "seconds": 12.5,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "socialpoint.es"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for socialpoint.es could not be read, so the account ID could not be verified against the platform's list."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10083",
+   "domain": "kwalee.com",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for kwalee.com could not be read, so the account ID 10083 could not be verified against the publisher's authorization.",
+   "suggestion": "",
+   "seconds": 13.0,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "kwalee.com"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for kwalee.com could not be read, so the account ID 10083 could not be verified against the publisher's authorization."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10098",
+   "domain": "jamcity.com",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for jamcity.com could not be read, so the account ID could not be verified against the platform's list.",
+   "suggestion": "",
+   "seconds": 12.5,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "jamcity.com"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for jamcity.com could not be read, so the account ID could not be verified against the platform's list."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10112",
+   "domain": "scopely.com",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt and app-ads.txt files for scopely.com could not be read, so the account ID could not be verified against the platform's list.",
+   "suggestion": "",
+   "seconds": 12.8,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "scopely.com"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt and app-ads.txt files for scopely.com could not be read, so the account ID could not be verified against the platform's list."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10121",
+   "domain": "braingames.net",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for braingames.net could not be read, so the account ID could not be verified against the platform's list.",
+   "suggestion": "",
+   "seconds": 13.3,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "braingames.net"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for braingames.net could not be read, so the account ID could not be verified against the platform's list."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10130",
+   "domain": "behaviol.com",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for behaviol.com could not be read, so the account ID could not be verified against the platform's list.",
+   "suggestion": "",
+   "seconds": 13.0,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "behaviol.com"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for behaviol.com could not be read, so the account ID could not be verified against the platform's list."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10141",
+   "domain": "dmobin.com",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for dmobin.com could not be read, so the account ID 10141 could not be verified against the publisher's authorization.",
+   "suggestion": "",
+   "seconds": 13.2,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "dmobin.com"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for dmobin.com could not be read, so the account ID 10141 could not be verified against the publisher's authorization."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10155",
+   "domain": "oddgames.com.au",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt and app-ads.txt files for oddgames.com.au could not be read, so the account ID could not be verified against the platform's list.",
+   "suggestion": "",
+   "seconds": 14.0,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "oddgames.com.au"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt and app-ads.txt files for oddgames.com.au could not be read, so the account ID could not be verified against the platform's list."
+     }
+    }
+   ]
+  },
+  {
+   "id": "12547",
+   "domain": "onewarrior.ru",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for onewarrior.ru could not be read, so the account ID 12547 could not be verified against the publisher's authorization.",
+   "suggestion": "",
+   "seconds": 13.8,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "onewarrior.ru"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for onewarrior.ru could not be read, so the account ID 12547 could not be verified against the publisher's authorization."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10161",
+   "domain": "fiogonia.com",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for fiogonia.com could not be read, so the account ID 10161 could not be verified against the publisher's authorization.",
+   "suggestion": "",
+   "seconds": 13.0,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "fiogonia.com"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for fiogonia.com could not be read, so the account ID 10161 could not be verified against the publisher's authorization."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10180",
+   "domain": "learnings.ai",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt and app-ads.txt files for learnings.ai could not be read, so the account ID could not be verified against the platform's list.",
+   "suggestion": "",
+   "seconds": 12.8,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "learnings.ai"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt and app-ads.txt files for learnings.ai could not be read, so the account ID could not be verified against the platform's list."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10198",
+   "domain": "actionfit.kr",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for actionfit.kr could not be read, so the account ID could not be verified against the platform's list.",
+   "suggestion": "",
+   "seconds": 12.5,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "actionfit.kr"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for actionfit.kr could not be read, so the account ID could not be verified against the platform's list."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10220",
+   "domain": "gimica.com",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for gimica.com could not be read, so the account ID 10220 could not be verified against the publisher's authorization.",
+   "suggestion": "",
+   "seconds": 12.9,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "gimica.com"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for gimica.com could not be read, so the account ID 10220 could not be verified against the publisher's authorization."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10243",
+   "domain": "play.works",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for play.works could not be read, so the account ID could not be verified against the platform's list.",
+   "suggestion": "",
+   "seconds": 12.5,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "play.works"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for play.works could not be read, so the account ID could not be verified against the platform's list."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10267",
+   "domain": "wizardgames.ca",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for wizardgames.ca could not be read, so the account ID could not be verified against the platform's list.",
+   "suggestion": "",
+   "seconds": 12.4,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "wizardgames.ca"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for wizardgames.ca could not be read, so the account ID could not be verified against the platform's list."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10297",
+   "domain": "thesoul-publishing.com",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt and app-ads.txt files for thesoul-publishing.com could not be read, so the account ID could not be verified against the platform's list.",
+   "suggestion": "",
+   "seconds": 13.0,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "thesoul-publishing.com"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt and app-ads.txt files for thesoul-publishing.com could not be read, so the account ID could not be verified against the platform's list."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10315",
+   "domain": "belka-games.com",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for belka-games.com could not be read, so the account ID 10315 could not be verified against the publisher's authorization.",
+   "suggestion": "",
+   "seconds": 13.1,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "belka-games.com"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for belka-games.com could not be read, so the account ID 10315 could not be verified against the publisher's authorization."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10326",
+   "domain": "gurugame.ai",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for gurugame.ai could not be read, so the account ID 10326 could not be verified against the publisher's authorization.",
+   "suggestion": "",
+   "seconds": 13.0,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "gurugame.ai"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for gurugame.ai could not be read, so the account ID 10326 could not be verified against the publisher's authorization."
+     }
+    }
+   ]
+  },
+  {
+   "id": "10350",
+   "domain": "hungrystudio.com",
+   "rule": "not_checked",
+   "agent": "not_checked",
+   "held": [],
+   "note": "The ads.txt file for hungrystudio.com could not be read, so the account ID 10350 could not be verified against the publisher's authorization.",
+   "suggestion": "",
+   "seconds": 13.2,
+   "trace": [
+    {
+     "tool": "read_lines",
+     "args": {
+      "domain": "hungrystudio.com"
+     },
+     "result": "Files could not be read."
+    },
+    {
+     "tool": "submit",
+     "args": {
+      "verdict": "not_checked",
+      "cited_id": "",
+      "note": "The ads.txt file for hungrystudio.com could not be read, so the account ID 10350 could not be verified against the publisher's authorization."
+     }
+    }
+   ]
+  }
+ ]
+}
